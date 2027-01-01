@@ -10,7 +10,7 @@ CV professionnel en français, PDF ATS et catalogue de projets.
 
 - CV PDF A4 sélectionnable.
 - Impression depuis le navigateur.
-- Recherche instantanée parmi 23 projets.
+- Recherche instantanée parmi 26 projets.
 - Filtres dépôt GitHub ou site client.
 - Liens Vercel, GitHub et sites clients distincts.
 - Contact, portfolio et LinkedIn.
@@ -41,3 +41,5 @@ Seul le PDF est publié. Le fichier Word est privé et exclu du dépôt et du d�
 
 ---
 [Lina Tireche](https://lina-tireche.tech) · [GitHub](https://github.com/lina-techno)
+
+Les nouvelles références incluent LinaTraduit, Car Brands API et le site client AboniDZ (sans démonstration Vercel).

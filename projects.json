@@ -86,13 +86,14 @@
       "JavaScript",
       "REST"
     ],
-    "summary": "Horaires indicatifs, calendrier, CSV, OpenAPI et compte à rebours.",
-    "details": "Un service calculant les horaires de prière à partir de paramètres astronomiques locaux, avec recherche par wilaya, horaires quotidiens et calendriers mensuels.",
+    "summary": "Horaires indicatifs, calendrier mensuel, CSV et OpenAPI.",
+    "details": "API de calcul indicatif en Algérie avec recherche FR/AR, calendrier par date, fuseau Africa/Algiers, export CSV et spécification OpenAPI. Les horaires doivent être vérifiés auprès des autorités locales.",
     "features": [
-      "Recherche des wilayas",
-      "Horaires du jour et prochaine prière",
-      "Calendrier mensuel",
-      "Réponses JSON pour les applications"
+      "Recherche des wilayas FR/AR",
+      "Calendrier journalier et mensuel",
+      "Compte à rebours et fuseau algérien",
+      "Export CSV et OpenAPI",
+      "Validation des paramètres et tests"
     ],
     "url": "https://algerian-prayer-times-api-lina-a760.vercel.app",
     "theme": "green",
@@ -319,13 +320,15 @@
       "JavaScript",
       "PWA"
     ],
-    "summary": "Suivi quotidien, historique, séries, archives et sauvegardes JSON.",
-    "details": "Un tableau de suivi des habitudes avec progression journalière, historique sur sept jours et séries de régularité.",
+    "summary": "Suivi des habitudes, historique, séries et sauvegardes.",
+    "details": "PWA de suivi des habitudes avec dates modifiables, catégories, notes, archives, progression et sauvegardes JSON locales.",
     "features": [
-      "Création d’habitudes",
-      "Suivi journalier",
-      "Séries et progression",
-      "Stockage local"
+      "Création, modification et archivage",
+      "Historique et record de séries",
+      "Graphique sur 14 jours",
+      "Recherche et filtres",
+      "Export/import JSON",
+      "PWA hors ligne"
     ],
     "url": "https://habit-tracker-lina-a760.vercel.app",
     "theme": "green",
@@ -387,13 +390,14 @@
       "JavaScript",
       "Web Storage"
     ],
-    "summary": "Parcours d’apprentissage, exercices, notes et progression.",
-    "details": "Roadmap interactive couvrant le frontend, le backend, Git, les tests et DevOps. Chaque sujet peut être validé, avec progression locale.",
+    "summary": "Parcours d’apprentissage avec exercices, notes et progression.",
+    "details": "Sept étapes et plus de 50 sujets couvrant frontend, backend, Git, qualité et DevOps, avec exercices concrets, notes et sauvegarde locale.",
     "features": [
-      "Sept étapes",
-      "Sujets et objectifs de pratique",
-      "Filtres par étape",
-      "Suivi local"
+      "Sept étapes et plus de 50 sujets",
+      "Exercices et ressources",
+      "Trois états de progression",
+      "Notes par sujet",
+      "Recherche et export/import JSON"
     ],
     "url": "https://web-development-roadmap-lina-a760.vercel.app",
     "theme": "rose",
@@ -410,13 +414,13 @@
       "JavaScript",
       "Wikimedia API"
     ],
-    "summary": "Recherche pédagogique, classement par pertinence, Wikipédia et favoris.",
-    "details": "Index éditorial local, recherche encyclopédique via Wikipédia et accès à une recherche web externe. Aucun crawler ni index global indépendant.",
+    "summary": "Recherche pédagogique, pertinence, Wikipédia et favoris.",
+    "details": "Index éditorial enrichi de ressources, classement par pertinence, recherche Wikipédia FR/EN/AR, favoris et historique. Pas de crawler ou index global indépendant.",
     "features": [
-      "Index local filtrable",
-      "Recherche Wikipédia si accessible",
-      "Liens externes",
-      "Interface originale"
+      "Index enrichi et score de pertinence",
+      "Wikipédia multilingue",
+      "Favoris et historique local",
+      "Tri et liens partageables"
     ],
     "url": "https://lina-knows-all-lina-a760.vercel.app",
     "theme": "blue",
@@ -433,13 +437,14 @@
       "JavaScript",
       "Video API"
     ],
-    "summary": "Vidéothèque originale, favoris, liste à regarder et reprise de lecture.",
-    "details": "Une plateforme de démonstration vidéo originale avec recherche, catégories, favoris et trois animations intégrées. Les vidéos locales restent sur l’appareil.",
+    "summary": "Vidéothèque, favoris, file à regarder et reprise de lecture.",
+    "details": "Vidéothèque de démonstration originale avec trois animations silencieuses, recherche, favoris, historique et lecture de fichiers locaux. Les fichiers restent sur l’appareil.",
     "features": [
-      "Lecteur vidéo",
-      "Recherche et catégories",
-      "Favoris locaux",
-      "Lecture de fichiers locaux"
+      "Import multiple de fichiers locaux",
+      "Favoris, historique et liste à regarder",
+      "Reprise et vitesse de lecture",
+      "Mode cinéma, boucle et lecture suivante",
+      "Mini-lecteur selon navigateur"
     ],
     "url": "https://mavie-tube-lina-a760.vercel.app",
     "theme": "rose",
@@ -456,13 +461,14 @@
       "GLSL",
       "Vite"
     ],
-    "summary": "Horloge Three.js, fuseaux horaires, chronomètre et personnalisation.",
-    "details": "Montre virtuelle Three.js avec cadran GLSL, matériaux métalliques, lumière dynamique, aiguilles à l’heure locale et contrôle orbital.",
+    "summary": "Montre 3D, fuseaux horaires, chronomètre et personnalisation.",
+    "details": "Montre Three.js à cadran GLSL, matériaux et éclairage réglables, aiguilles synchronisées avec fuseaux horaires, chronomètre et captures PNG.",
     "features": [
-      "Shader GLSL",
-      "Géométrie et matériaux 3D",
-      "Heure locale en direct",
-      "Zoom et rotation"
+      "Shader GLSL à cadran personnalisable",
+      "Fuseaux horaires et aiguilles fluides",
+      "Éclairage et rotation orbitale",
+      "Chronomètre avec tours",
+      "Capture PNG et secours numérique"
     ],
     "url": "https://threejs-analog-watch-lina-a760.vercel.app",
     "theme": "gold",
@@ -536,5 +542,81 @@
     "url": "https://time-zone-explorer-lina-a760.vercel.app",
     "theme": "slate",
     "repo": "https://github.com/lina-techno/fuseau-horraire"
+  },
+  {
+    "slug": "lina-traduit",
+    "title": "LinaTraduit",
+    "category": "Applications web",
+    "visual": "LT",
+    "stack": [
+      "React",
+      "Vite",
+      "Express",
+      "Node.js"
+    ],
+    "summary": "Traducteur multilingue avec carnet de phrases et favoris.",
+    "details": "Interface douce en français et arabe avec 20 langues, historique local, synthèse vocale et API Express séparée. MyMemory est utilisé pour les traductions libres et peut être soumis à des quotas.",
+    "features": [
+      "20 langues",
+      "Carnet de 38 expressions",
+      "Favoris et historique locaux",
+      "Lecture vocale",
+      "API REST et CORS"
+    ],
+    "url": "https://lina-traduit-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/translationApp-LinaTraduit",
+    "apiUrl": "https://lina-traduit-api-lina-a760.vercel.app",
+    "theme": "rose"
+  },
+  {
+    "slug": "aboni-dz",
+    "title": "AboniDZ",
+    "category": "Sites clients",
+    "visual": "AB",
+    "stack": [
+      "React",
+      "TypeScript",
+      "NestJS",
+      "MySQL",
+      "Knex"
+    ],
+    "summary": "Boutique d’abonnements numériques.",
+    "details": "Vitrine multilingue, catalogue, commandes, comptes et administration. Le code documenté est indépendant du service client ; aucune copie de démonstration Vercel n’est publiée.",
+    "features": [
+      "Catalogue multilingue",
+      "Commandes et comptes",
+      "Administration et permissions",
+      "API REST et MySQL"
+    ],
+    "url": "https://abonidz.com",
+    "repo": "https://github.com/lina-techno/online-subscriptions-store",
+    "client": "https://abonidz.com",
+    "clientOnly": true,
+    "theme": "teal"
+  },
+  {
+    "slug": "car-brands-api",
+    "title": "Car Brands API",
+    "category": "API & données",
+    "visual": "200",
+    "stack": [
+      "NestJS",
+      "Express",
+      "TypeScript",
+      "SSR"
+    ],
+    "summary": "Catalogue de 200 marques automobiles.",
+    "details": "API REST en lecture seule et catalogue HTML rendu côté serveur de marques actuelles et historiques, sans classement des ventes.",
+    "features": [
+      "200 marques uniques",
+      "Recherche, filtres et pagination",
+      "Export CSV",
+      "Documentation OpenAPI",
+      "Rendu SSR"
+    ],
+    "url": "https://car-brands-api-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/carBrandsApi",
+    "apiUrl": "https://car-brands-api-lina-a760.vercel.app/api/brands?limit=200",
+    "theme": "gold"
   }
 ]
