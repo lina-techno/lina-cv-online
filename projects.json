@@ -1,31 +1,5 @@
 [
   {
-    "slug": "rare-finds-store",
-    "title": "Rare Finds Store",
-    "category": "Sites clients",
-    "visual": "RF",
-    "stack": [
-      "React",
-      "Vite",
-      "Express",
-      "MySQL",
-      "Tailwind CSS"
-    ],
-    "summary": "Boutique en ligne de maroquinerie pour le marché algérien.",
-    "details": "Une application e-commerce structurée autour du catalogue, du panier, des commandes et de la livraison, avec gestion administrative et CMS. Le site client reste indépendant ; la version Vercel est une vitrine de présentation sans paiement ni collecte de données.",
-    "features": [
-      "Catalogue et fiches produits",
-      "Panier et suivi des commandes dans l’application complète",
-      "Administration et gestion de contenu",
-      "Démonstration publique autonome"
-    ],
-    "url": "https://rare-finds-store-lina-a760.vercel.app",
-    "repo": "https://github.com/lina-techno/rare-finds-store",
-    "client": "https://rarefindsstore.com",
-    "demo": true,
-    "theme": "rose"
-  },
-  {
     "slug": "fansan-industrie",
     "title": "FAN SAN Industrie",
     "category": "Sites clients",

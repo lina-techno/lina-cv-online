@@ -10,7 +10,7 @@ CV professionnel en français, PDF ATS et catalogue de projets.
 
 - CV PDF A4 sélectionnable.
 - Impression depuis le navigateur.
-- Recherche instantanée parmi 31 projets.
+- Recherche instantanée parmi 30 projets.
 - Filtres dépôt GitHub ou site client.
 - Accès Vercel, dépôts GitHub et sites clients distincts.
 - Contact, portfolio et LinkedIn.
