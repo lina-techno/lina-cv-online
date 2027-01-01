@@ -643,5 +643,103 @@
     "repo": "https://github.com/lina-techno/ai-video-motion-graphics-editing",
     "codeOnly": true,
     "theme": "rose"
+  },
+  {
+    "slug": "fizzisoda",
+    "title": "Fizzi Soda",
+    "category": "Applications web",
+    "visual": "FZ",
+    "stack": [
+      "Next.js",
+      "React",
+      "Three.js",
+      "GSAP",
+      "Prismic"
+    ],
+    "summary": "Expérience de marque 3D et découverte de saveurs.",
+    "details": "Vitrine interactive avec canette 3D, cinq saveurs et mode léger. Le CMS original reste optionnel.",
+    "features": [
+      "Canette 3D",
+      "Sélection des saveurs",
+      "Mode léger",
+      "CMS optionnel"
+    ],
+    "url": "https://fizzisoda-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/fizzisoda",
+    "demo": true,
+    "theme": "rose"
+  },
+  {
+    "slug": "travel-saas",
+    "title": "TravelSaaS",
+    "category": "Applications web",
+    "visual": "TR",
+    "stack": [
+      "Angular",
+      "TypeScript",
+      ".NET",
+      "SQLite"
+    ],
+    "summary": "Tableau de bord de gestion des voyages.",
+    "details": "Démonstration Angular autonome : suivi et création des voyages fictifs, recherche et indicateurs. Le backend .NET est conservé séparément et non connecté à la démo.",
+    "features": [
+      "Tableau de bord",
+      "Gestion de voyages fictifs",
+      "Recherche et filtres",
+      "Architecture front et API"
+    ],
+    "url": "https://travel-saas-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/travelSaaS",
+    "demo": true,
+    "theme": "gold"
+  },
+  {
+    "slug": "footlockerdz",
+    "title": "FootLockerDZ",
+    "category": "Applications web",
+    "visual": "FL",
+    "stack": [
+      "React",
+      "Vite",
+      "Express",
+      "MongoDB",
+      "Stripe"
+    ],
+    "summary": "Catalogue e-commerce de sneakers et panier.",
+    "details": "Démonstration indépendante avec catalogue, filtres et panier local. Le backend Express et les intégrations de paiement de la version complète ne sont pas actifs.",
+    "features": [
+      "Catalogue",
+      "Recherche et filtres",
+      "Panier local",
+      "API Express dans le code source"
+    ],
+    "url": "https://footlockerdz-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/footLockerdz",
+    "demo": true,
+    "theme": "slate"
+  },
+  {
+    "slug": "threejs-star",
+    "title": "Stella — étoile interactive 3D",
+    "category": "Applications web",
+    "visual": "✳",
+    "stack": [
+      "Three.js",
+      "GLSL",
+      "WebGL",
+      "Vite"
+    ],
+    "summary": "Étoile 3D avec surface procédurale et couronne lumineuse.",
+    "details": "Expérience visuelle originale : rotation, zoom, température visuelle, activité de surface, couronne et pause. Simulation artistique, non astrophysique.",
+    "features": [
+      "Shaders GLSL",
+      "Caméra orbitale",
+      "Paramètres en temps réel",
+      "Respect du mouvement réduit",
+      "Aperçu sans WebGL"
+    ],
+    "url": "https://threejs-star-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/lina-portfolio/tree/main/projects/stella",
+    "theme": "gold"
   }
 ]

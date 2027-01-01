@@ -67,6 +67,7 @@ for k,v in education:p(f'<b>{e(k)}</b> - {e(v)}')
 p('Projets techniques','head')
 for k,stack,desc,url in projects:
     p(f'<b>{pdf_link(k,url)}</b> - {e(stack)}<br/>{e(desc)}','project')
+p('Autres projets : '+ ' | '.join(pdf_link(v['title'],v['url']) for v in allprojects if v['slug'] in ['fizzisoda','travel-saas','footlockerdz','threejs-star']),'contact')
 p('Autres réalisations : '+pdf_link('lina-tireche.tech/portfolio',portfolio),'contact')
 doc=SimpleDocTemplate(str(ROOT/'CV_Lina_Tireche.pdf'),pagesize=A4,leftMargin=42,rightMargin=42,topMargin=34,bottomMargin=30,title='Lina Tireche - Ingénieure réseaux, Full-stack et DevOps',author=name)
 doc.build(story)
