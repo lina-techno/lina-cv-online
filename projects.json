@@ -1,0 +1,540 @@
+[
+  {
+    "slug": "rare-finds-store",
+    "title": "Rare Finds Store",
+    "category": "Sites clients",
+    "visual": "RF",
+    "stack": [
+      "React",
+      "Vite",
+      "Express",
+      "MySQL",
+      "Tailwind CSS"
+    ],
+    "summary": "Boutique en ligne de maroquinerie pour le marché algérien.",
+    "details": "Une application e-commerce structurée autour du catalogue, du panier, des commandes et de la livraison, avec gestion administrative et CMS. Le site client reste indépendant ; la version Vercel est une vitrine de présentation sans paiement ni collecte de données.",
+    "features": [
+      "Catalogue et fiches produits",
+      "Panier et suivi des commandes dans l’application complète",
+      "Administration et gestion de contenu",
+      "Démonstration publique autonome"
+    ],
+    "url": "https://rare-finds-store-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/rare-finds-store",
+    "client": "https://rarefindsstore.com",
+    "demo": true,
+    "theme": "rose"
+  },
+  {
+    "slug": "fansan-industrie",
+    "title": "FAN SAN Industrie",
+    "category": "Sites clients",
+    "visual": "FS",
+    "stack": [
+      "Python",
+      "Django",
+      "HTML",
+      "CSS",
+      "SQLite"
+    ],
+    "summary": "Catalogue industriel dédié à la ventilation et au matériel électrique.",
+    "details": "Site institutionnel et catalogue de produits avec catégories, partenaires et panneau de gestion. La démonstration Vercel est une vitrine indépendante ; le site client complet reste accessible sur son domaine officiel.",
+    "features": [
+      "Présentation des produits et catégories",
+      "Gestion de contenu et de partenaires",
+      "Administration Django dans l’application complète",
+      "Vitrine publique sans données privées"
+    ],
+    "url": "https://fansan-industrie-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/fansan-industrie",
+    "client": "https://fansan-industrie.com",
+    "demo": true,
+    "theme": "teal"
+  },
+  {
+    "slug": "cv-editor",
+    "title": "CV Editor",
+    "category": "Applications web",
+    "visual": "CV",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "jsPDF",
+      "html2canvas"
+    ],
+    "summary": "Éditeur de CV multilingue avec aperçu et export.",
+    "details": "Une application qui permet de personnaliser un CV sur une page, d’ajuster le design et de préparer un export PDF ou une impression directement dans le navigateur.",
+    "features": [
+      "Aperçu en temps réel",
+      "Personnalisation des couleurs et typographies",
+      "Cinq langues, LTR et RTL",
+      "Sauvegarde locale et export PDF"
+    ],
+    "url": "https://cv-editor-lina-a760.vercel.app",
+    "theme": "blue",
+    "repo": "https://github.com/lina-techno/cv-editor"
+  },
+  {
+    "slug": "algerian-prayer-times-api",
+    "title": "Algerian Prayer Times API",
+    "category": "API & données",
+    "visual": "API",
+    "stack": [
+      "Node.js",
+      "Express",
+      "JavaScript",
+      "REST"
+    ],
+    "summary": "Horaires indicatifs, calendrier, CSV, OpenAPI et compte à rebours.",
+    "details": "Un service calculant les horaires de prière à partir de paramètres astronomiques locaux, avec recherche par wilaya, horaires quotidiens et calendriers mensuels.",
+    "features": [
+      "Recherche des wilayas",
+      "Horaires du jour et prochaine prière",
+      "Calendrier mensuel",
+      "Réponses JSON pour les applications"
+    ],
+    "url": "https://algerian-prayer-times-api-lina-a760.vercel.app",
+    "theme": "green",
+    "repo": "https://github.com/lina-techno/algerian-prayer-times-api"
+  },
+  {
+    "slug": "catalogue-excellence-tapis",
+    "title": "Excellence Tapis",
+    "category": "Catalogues PWA",
+    "visual": "ET",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PWA"
+    ],
+    "summary": "Catalogue mobile de tapis de mosquée, en arabe.",
+    "details": "Une galerie de produits responsive avec fiches détaillées, présentation des matières et coloris, installable comme application web progressive.",
+    "features": [
+      "Galerie et filtres",
+      "Interface arabe RTL",
+      "Service Worker et manifeste PWA",
+      "Consultation hors ligne après mise en cache"
+    ],
+    "url": "https://catalogue-excellence-tapis-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/catalogue-excellence-tapis",
+    "theme": "teal"
+  },
+  {
+    "slug": "catalogue-golden-carpet",
+    "title": "Golden Carpet",
+    "category": "Catalogues PWA",
+    "visual": "GC",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PWA"
+    ],
+    "summary": "Catalogue numérique de tapis, conçu pour le mobile.",
+    "details": "Un catalogue interactif pour présenter les modèles et les variantes de tapis, avec une expérience en arabe et un mode hors ligne après installation.",
+    "features": [
+      "Fiches et galerie produits",
+      "Navigation responsive RTL",
+      "Installation PWA",
+      "Mise en cache des contenus"
+    ],
+    "url": "https://catalogue-golden-carpet-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/catalogue-golden-carpet",
+    "theme": "gold"
+  },
+  {
+    "slug": "genealogy-study-case-file-explorer",
+    "title": "Explorateur généalogique",
+    "category": "API & données",
+    "visual": "GED",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "GEDCOM",
+      "JSON"
+    ],
+    "summary": "Exploration d’archives et inspection de fichiers GEDCOM.",
+    "details": "Une interface pour parcourir des dossiers, consulter des métadonnées et analyser des relations GEDCOM. La version publique utilise exclusivement des données fictives, sans archives familiales réelles.",
+    "features": [
+      "Navigation dans une arborescence",
+      "Inspecteur GEDCOM",
+      "Recherche et comparaison",
+      "Données de démonstration fictives"
+    ],
+    "url": "https://genealogy-study-case-file-explorer-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/genealogy-study-case-file-explorer",
+    "demo": true,
+    "theme": "slate"
+  },
+  {
+    "slug": "makeup-brands-list-api",
+    "title": "Makeup Brands API",
+    "category": "API & données",
+    "visual": "JSON",
+    "stack": [
+      "Node.js",
+      "Express",
+      "JavaScript",
+      "REST"
+    ],
+    "summary": "Annuaire et API de recherche de marques de cosmétique.",
+    "details": "Un annuaire web associé à une API JSON qui facilite la recherche de marques, la consultation de leurs fiches et le filtrage par catégorie ou pays.",
+    "features": [
+      "Recherche de marques",
+      "Filtres par catégorie et pays",
+      "Routes REST JSON",
+      "Interface HTML rendue côté serveur"
+    ],
+    "url": "https://makeup-brands-list-api-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/makeup-brands-list-api",
+    "theme": "rose"
+  },
+  {
+    "slug": "emolex",
+    "title": "Émolex",
+    "category": "Applications web",
+    "visual": "✳",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Web Storage"
+    ],
+    "summary": "Traducteur de langage visuel et dictionnaire interactif.",
+    "details": "Une application permettant d’interpréter des séquences de symboles, de les traduire dans plusieurs langues et de personnaliser un dictionnaire local. Aucun compte cloud n’est nécessaire.",
+    "features": [
+      "Traduction français, anglais et arabe",
+      "Recherche dans le dictionnaire",
+      "Registres contextuels",
+      "Personnalisation conservée localement"
+    ],
+    "url": "https://emolex-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/secret-lina-language",
+    "theme": "green"
+  },
+  {
+    "slug": "github-license-comparison",
+    "title": "OpenLicense Suite",
+    "category": "Applications web",
+    "visual": "OSS",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "JSON",
+      "i18n"
+    ],
+    "summary": "Comparateur pédagogique des licences open source.",
+    "details": "Un guide interactif pour explorer les différences entre licences et apprendre les principes de Git, GitHub et des pratiques DevOps.",
+    "features": [
+      "Comparaison des licences",
+      "Guide Git et DevOps",
+      "Interface multilingue",
+      "Thèmes et mise en page responsive"
+    ],
+    "url": "https://github-license-comparison-lina-a760.vercel.app",
+    "repo": "https://github.com/lina-techno/github-license-comparison",
+    "theme": "blue"
+  },
+  {
+    "slug": "simple-calculator",
+    "title": "Calculatrice simple",
+    "category": "Applications web",
+    "visual": "±",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PWA"
+    ],
+    "summary": "Calculatrice du quotidien avec historique local.",
+    "details": "Une application responsive avec opérations arithmétiques, parenthèses et historique de calcul sauvegardé localement.",
+    "features": [
+      "Opérations et pourcentages",
+      "Priorité des opérations",
+      "Historique local",
+      "Utilisation au clavier"
+    ],
+    "url": "https://simple-calculator-lina-a760.vercel.app",
+    "theme": "blue",
+    "repo": "https://github.com/lina-techno/simple-calculator"
+  },
+  {
+    "slug": "scientific-calculator",
+    "title": "Calculatrice scientifique",
+    "category": "Applications web",
+    "visual": "∑",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PWA"
+    ],
+    "summary": "Calculatrice scientifique avec fonctions avancées.",
+    "details": "Calcul d’expressions sans eval, avec logarithmes, trigonométrie, puissances et mémoire.",
+    "features": [
+      "Mode DEG/RAD",
+      "Logarithmes et racines",
+      "Puissances et factorielles",
+      "Mémoire et historique"
+    ],
+    "url": "https://scientific-calculator-lina-a760.vercel.app",
+    "theme": "slate",
+    "repo": "https://github.com/lina-techno/advanced-calculator"
+  },
+  {
+    "slug": "alarm-clock-pwa",
+    "title": "Réveil PWA",
+    "category": "Applications web",
+    "visual": "⏰",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PWA"
+    ],
+    "summary": "Réveil installable avec sonnerie et répétition.",
+    "details": "Application de réveil locale avec report et sonnerie. Les alarmes nécessitent que l’application reste active ; le navigateur peut suspendre les minuteurs en arrière-plan.",
+    "features": [
+      "Réveils quotidiens",
+      "Report de cinq minutes",
+      "Sonnerie de test",
+      "Installation et cache hors ligne"
+    ],
+    "url": "https://alarm-clock-pwa-lina-a760.vercel.app",
+    "theme": "blue",
+    "repo": "https://github.com/lina-techno/clock-app"
+  },
+  {
+    "slug": "habit-tracker",
+    "title": "Habit Tracker",
+    "category": "Applications web",
+    "visual": "✓",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PWA"
+    ],
+    "summary": "Suivi quotidien, historique, séries, archives et sauvegardes JSON.",
+    "details": "Un tableau de suivi des habitudes avec progression journalière, historique sur sept jours et séries de régularité.",
+    "features": [
+      "Création d’habitudes",
+      "Suivi journalier",
+      "Séries et progression",
+      "Stockage local"
+    ],
+    "url": "https://habit-tracker-lina-a760.vercel.app",
+    "theme": "green",
+    "repo": "https://github.com/lina-techno/habit-tracker"
+  },
+  {
+    "slug": "electronic-mesbaha",
+    "title": "Mesbaha électronique",
+    "category": "Applications web",
+    "visual": "33",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PWA"
+    ],
+    "summary": "Compteur numérique de dhikr avec objectifs.",
+    "details": "Une mesbaha électronique avec plusieurs dhikr, objectifs personnalisables, compteur de cycles et sauvegarde locale.",
+    "features": [
+      "Compteurs indépendants",
+      "Objectifs 33, 99 et 100",
+      "Vibration facultative",
+      "Sauvegarde locale"
+    ],
+    "url": "https://electronic-mesbaha-lina-a760.vercel.app",
+    "theme": "gold",
+    "repo": "https://github.com/lina-techno/masbaha-electronique"
+  },
+  {
+    "slug": "universal-converter",
+    "title": "Convertisseur universel",
+    "category": "Applications web",
+    "visual": "115",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "summary": "115 unités de mesure dans 14 catégories.",
+    "details": "Un outil de conversion instantanée de grandeurs physiques et informatiques, avec températures, unités SI et impériales, inversion et copie.",
+    "features": [
+      "115 unités",
+      "14 catégories",
+      "Conversions affines de températures",
+      "Copie du résultat"
+    ],
+    "url": "https://universal-converter-lina-a760.vercel.app",
+    "theme": "teal",
+    "repo": "https://github.com/lina-techno/universal-converter"
+  },
+  {
+    "slug": "web-development-roadmap",
+    "title": "Roadmap Web interactive",
+    "category": "Applications web",
+    "visual": "↗",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Web Storage"
+    ],
+    "summary": "Parcours d’apprentissage, exercices, notes et progression.",
+    "details": "Roadmap interactive couvrant le frontend, le backend, Git, les tests et DevOps. Chaque sujet peut être validé, avec progression locale.",
+    "features": [
+      "Sept étapes",
+      "Sujets et objectifs de pratique",
+      "Filtres par étape",
+      "Suivi local"
+    ],
+    "url": "https://web-development-roadmap-lina-a760.vercel.app",
+    "theme": "rose",
+    "repo": "https://github.com/lina-techno/roadmap-web"
+  },
+  {
+    "slug": "lina-knows-all",
+    "title": "LinaKnowsAll",
+    "category": "Applications web",
+    "visual": "L",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Wikimedia API"
+    ],
+    "summary": "Recherche pédagogique, classement par pertinence, Wikipédia et favoris.",
+    "details": "Index éditorial local, recherche encyclopédique via Wikipédia et accès à une recherche web externe. Aucun crawler ni index global indépendant.",
+    "features": [
+      "Index local filtrable",
+      "Recherche Wikipédia si accessible",
+      "Liens externes",
+      "Interface originale"
+    ],
+    "url": "https://lina-knows-all-lina-a760.vercel.app",
+    "theme": "blue",
+    "repo": "https://github.com/lina-techno/lina-google-clone"
+  },
+  {
+    "slug": "mavie-tube",
+    "title": "MaVieTube",
+    "category": "Applications web",
+    "visual": "▶",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Video API"
+    ],
+    "summary": "Vidéothèque originale, favoris, liste à regarder et reprise de lecture.",
+    "details": "Une plateforme de démonstration vidéo originale avec recherche, catégories, favoris et trois animations intégrées. Les vidéos locales restent sur l’appareil.",
+    "features": [
+      "Lecteur vidéo",
+      "Recherche et catégories",
+      "Favoris locaux",
+      "Lecture de fichiers locaux"
+    ],
+    "url": "https://mavie-tube-lina-a760.vercel.app",
+    "theme": "rose",
+    "repo": "https://github.com/lina-techno/lina-youtube-clone"
+  },
+  {
+    "slug": "threejs-analog-watch",
+    "title": "Montre analogique 3D",
+    "category": "Applications web",
+    "visual": "◴",
+    "stack": [
+      "Three.js",
+      "WebGL",
+      "GLSL",
+      "Vite"
+    ],
+    "summary": "Horloge Three.js, fuseaux horaires, chronomètre et personnalisation.",
+    "details": "Montre virtuelle Three.js avec cadran GLSL, matériaux métalliques, lumière dynamique, aiguilles à l’heure locale et contrôle orbital.",
+    "features": [
+      "Shader GLSL",
+      "Géométrie et matériaux 3D",
+      "Heure locale en direct",
+      "Zoom et rotation"
+    ],
+    "url": "https://threejs-analog-watch-lina-a760.vercel.app",
+    "theme": "gold",
+    "repo": "https://github.com/lina-techno/threejs-clock"
+  },
+  {
+    "slug": "united-states-api",
+    "title": "United States API",
+    "category": "API & données",
+    "visual": "US",
+    "stack": [
+      "Node.js",
+      "Vercel Functions",
+      "JSON",
+      "SSR"
+    ],
+    "summary": "API des 50 États américains avec leurs capitales.",
+    "details": "Service Node.js avec liste des 50 États, codes postaux, capitales, filtre et interface SSR. Washington D.C. n’est pas un État.",
+    "features": [
+      "50 États",
+      "Codes et capitales",
+      "API JSON filtrable",
+      "HTML rendu côté serveur"
+    ],
+    "url": "https://united-states-api-lina-a760.vercel.app",
+    "theme": "blue",
+    "repo": "https://github.com/lina-techno/united-states-administrative-states-api"
+  },
+  {
+    "slug": "world-countries-ssr-api",
+    "title": "World Countries API",
+    "category": "API & données",
+    "visual": "249",
+    "stack": [
+      "Node.js",
+      "Vercel Functions",
+      "ISO 3166-1",
+      "SSR"
+    ],
+    "summary": "API et interface SSR de pays et territoires.",
+    "details": "Répertoire des 249 entrées ISO 3166-1 du jeu de données fourni, avec codes alpha-2, alpha-3 et numériques, noms français et filtre.",
+    "features": [
+      "249 entrées pays et territoires",
+      "Codes ISO",
+      "Recherche textuelle",
+      "Rendu côté serveur"
+    ],
+    "url": "https://world-countries-ssr-api-lina-a760.vercel.app",
+    "theme": "teal",
+    "repo": "https://github.com/lina-techno/world-countries-api"
+  },
+  {
+    "slug": "time-zone-explorer",
+    "title": "Fuseaux horaires",
+    "category": "Applications web",
+    "visual": "UTC",
+    "stack": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Intl"
+    ],
+    "summary": "Comparateur de fuseaux et guide UTC.",
+    "details": "Explorateur des règles horaires du navigateur : compare deux villes à la même date, leurs décalages et leurs dates locales, et explique l’heure d’été.",
+    "features": [
+      "Comparaison d’instants",
+      "Identifiants IANA",
+      "Décalages fractionnaires",
+      "Horloges mondiales"
+    ],
+    "url": "https://time-zone-explorer-lina-a760.vercel.app",
+    "theme": "slate",
+    "repo": "https://github.com/lina-techno/fuseau-horraire"
+  }
+]

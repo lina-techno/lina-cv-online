@@ -1,0 +1,6 @@
+node_modules/
+*.docx
+generate.py
+projects.json
+README.md
+test.mjs

@@ -1,0 +1,4 @@
+const $=id=>document.getElementById(id),cards=[...document.querySelectorAll('.directory .grid article')];
+const fold=s=>s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase().trim();
+function filter(){const q=fold($('project-search').value);let n=0;for(const c of cards){const match=fold(c.textContent).includes(q)&&(!$('with-code').checked||!!c.querySelector('a[href^="https://github.com/"]'))&&(!$('with-client').checked||[...c.querySelectorAll('a')].some(a=>a.textContent==='Site client'));c.hidden=!match;if(match)n++}$('project-count').textContent=n+' / '+cards.length+' projets';}
+$('project-search').oninput=filter;$('with-code').onchange=filter;$('with-client').onchange=filter;$('reset-filter').onclick=()=>{$('project-search').value='';$('with-code').checked=false;$('with-client').checked=false;filter()};$('print-cv').onclick=()=>window.print();filter();
