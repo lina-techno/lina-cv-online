@@ -414,7 +414,7 @@
       "JavaScript",
       "Wikimedia API"
     ],
-    "summary": "Recherche pédagogique, pertinence, Wikipédia et favoris.",
+    "summary": "Moteur de recherche pédagogique, accueil centré, résultats, Wikipédia et favoris.",
     "details": "Index éditorial enrichi de ressources, classement par pertinence, recherche Wikipédia FR/EN/AR, favoris et historique. Pas de crawler ou index global indépendant.",
     "features": [
       "Index enrichi et score de pertinence",
@@ -437,7 +437,7 @@
       "JavaScript",
       "Video API"
     ],
-    "summary": "Vidéothèque, favoris, file à regarder et reprise de lecture.",
+    "summary": "Vidéothèque avec grille, navigation latérale, lecteur et favoris.",
     "details": "Vidéothèque de démonstration originale avec trois animations silencieuses, recherche, favoris, historique et lecture de fichiers locaux. Les fichiers restent sur l’appareil.",
     "features": [
       "Import multiple de fichiers locaux",
@@ -618,5 +618,30 @@
     "repo": "https://github.com/lina-techno/carBrandsApi",
     "apiUrl": "https://car-brands-api-lina-a760.vercel.app/api/brands?limit=200",
     "theme": "gold"
+  },
+  {
+    "slug": "ai-video-motion-graphics-editing",
+    "title": "Motion Workflow",
+    "category": "Outils créatifs",
+    "visual": "MW",
+    "stack": [
+      "React",
+      "TypeScript",
+      "Remotion",
+      "FFmpeg"
+    ],
+    "summary": "Workflow local de montage vidéo assisté, motion graphics et sous-titres synchronisés.",
+    "details": "Une pipeline locale adaptée du projet Remotion fourni : préparation des médias, timeline, transitions, sous-titres et rendu vertical. La démonstration publique est silencieuse et ne contient aucun média client. La transcription externe doit être configurée séparément.",
+    "features": [
+      "Composition verticale 1080 × 1920",
+      "Animations synchronisées à la timeline",
+      "Sous-titres à timecodes",
+      "Préparation FFprobe",
+      "Rendu local et documentation"
+    ],
+    "url": "https://github.com/lina-techno/ai-video-motion-graphics-editing",
+    "repo": "https://github.com/lina-techno/ai-video-motion-graphics-editing",
+    "codeOnly": true,
+    "theme": "rose"
   }
 ]

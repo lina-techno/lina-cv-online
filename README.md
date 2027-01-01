@@ -10,9 +10,9 @@ CV professionnel en français, PDF ATS et catalogue de projets.
 
 - CV PDF A4 sélectionnable.
 - Impression depuis le navigateur.
-- Recherche instantanée parmi 26 projets.
+- Recherche instantanée parmi 27 projets.
 - Filtres dépôt GitHub ou site client.
-- Liens Vercel, GitHub et sites clients distincts.
+- Accès Vercel, dépôts GitHub et sites clients distincts.
 - Contact, portfolio et LinkedIn.
 - Génération reproductible et données centralisées.
 
@@ -29,7 +29,7 @@ python -m http.server 8000
 
 ## Organisation
 
-`generate.py` : génération avec ReportLab et python-docx (polices Liberation Sans), `projects.json` : données, `index.html` : CV web, `CV_Lina_Tireche.pdf` : CV public, `app.js` : filtres.
+`generate.py` : génération avec ReportLab (polices Liberation Sans), `projects.json` : données, `index.html` : CV web, `CV_Lina_Tireche.pdf` : CV public, `app.js` : filtres.
 
 ## Déploiement
 
@@ -37,7 +37,7 @@ Production Vercel dans l’équipe lina. Aucun secret nécessaire. Les fichiers 
 
 ## Limites et confidentialité
 
-Seul le PDF est publié. Le fichier Word est privé et exclu du dépôt et du déploiement. Aucun résultat ATS garanti ni expérience non confirmée.
+Le PDF est le seul format de CV généré et publié. Aucun résultat ATS garanti ni expérience non confirmée.
 
 ---
 [Lina Tireche](https://lina-tireche.tech) · [GitHub](https://github.com/lina-techno)
