@@ -687,9 +687,9 @@
       "Panier local",
       "Architecture Express dans la version d’origine"
     ],
-    "url": "https://footlockerdz-lina-a760.vercel.app",
+    "url": "https://github.com/lina-techno/footLockerdz",
     "repo": "https://github.com/lina-techno/footLockerdz",
-    "demo": true,
+    "codeOnly": true,
     "theme": "slate"
   },
   {
