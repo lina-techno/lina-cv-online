@@ -681,7 +681,7 @@
       "SQLite"
     ],
     "summary": "Tableau de bord de gestion des voyages.",
-    "details": "Démonstration Angular autonome : suivi et création des voyages fictifs, recherche et indicateurs. Le backend .NET est conservé séparément et non connecté à la démo.",
+    "details": "Démonstration Angular autonome : suivi et création des voyages fictifs, recherche et indicateurs. Le backend .NET de la version d’origine n’est pas publié ni connecté à la démo.",
     "features": [
       "Tableau de bord",
       "Gestion de voyages fictifs",
@@ -706,12 +706,12 @@
       "Stripe"
     ],
     "summary": "Catalogue e-commerce de sneakers et panier.",
-    "details": "Démonstration indépendante avec catalogue, filtres et panier local. Le backend Express et les intégrations de paiement de la version complète ne sont pas actifs.",
+    "details": "Démonstration indépendante avec catalogue, filtres et panier local. Le backend Express et les intégrations de paiement de la version d’origine ne sont pas publiés ni actifs.",
     "features": [
       "Catalogue",
       "Recherche et filtres",
       "Panier local",
-      "API Express dans le code source"
+      "Architecture Express dans la version d’origine"
     ],
     "url": "https://footlockerdz-lina-a760.vercel.app",
     "repo": "https://github.com/lina-techno/footLockerdz",
