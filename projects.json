@@ -12,17 +12,17 @@
       "SQLite"
     ],
     "summary": "Catalogue industriel dédié à la ventilation et au matériel électrique.",
-    "details": "Site institutionnel et catalogue de produits avec catégories, partenaires et panneau de gestion. La démonstration Vercel est une vitrine indépendante ; le site client complet reste accessible sur son domaine officiel.",
+    "details": "Site institutionnel et catalogue de produits avec catégories, partenaires et panneau de gestion. Le site client reste accessible sur son domaine officiel.",
     "features": [
       "Présentation des produits et catégories",
       "Gestion de contenu et de partenaires",
       "Administration Django dans l’application complète",
       "Vitrine publique sans données privées"
     ],
-    "url": "https://fansan-industrie-lina-a760.vercel.app",
+    "url": "https://fansan-industrie.com",
     "repo": "https://github.com/lina-techno/fansan-industrie",
     "client": "https://fansan-industrie.com",
-    "demo": true,
+    "clientOnly": true,
     "theme": "teal"
   },
   {
@@ -638,7 +638,7 @@
       "Mode léger",
       "CMS optionnel"
     ],
-    "url": "https://fizzisoda-lina-a760.vercel.app",
+    "url": "https://fizzi-beta.vercel.app/",
     "repo": "https://github.com/lina-techno/fizzisoda",
     "demo": true,
     "theme": "rose"
@@ -662,9 +662,9 @@
       "Recherche et filtres",
       "Architecture front et API"
     ],
-    "url": "https://travel-saas-lina-a760.vercel.app",
+    "url": "https://github.com/lina-techno/travelSaaS",
     "repo": "https://github.com/lina-techno/travelSaaS",
-    "demo": true,
+    "codeOnly": true,
     "theme": "gold"
   },
   {
