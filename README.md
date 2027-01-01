@@ -1,4 +1,4 @@
-# Lina Tireche — CV en ligne
+# Lina Tireche (Lina Techno) — CV en ligne
 
 **[Accéder à la version en ligne](https://lina-tireche-cv-lina-a760.vercel.app)** · [Portfolio](https://lina-tireche.tech) · [Dépôt GitHub](https://github.com/lina-techno/lina-cv-online)
 

@@ -17,7 +17,7 @@ contacts=[
     ("+33 7 74 87 26 32","tel:+33774872632"),
     ("lina-tireche.tech","https://lina-tireche.tech"),
     ("linkedin.com/in/linatir","https://fr.linkedin.com/in/linatir"),
-    ("github.com/lina-techno","https://github.com/lina-techno"),
+    ("GitHub : lina-techno","https://github.com/lina-techno"),
 ]
 profile="Ingénieure réseaux issue de l’USTHB, en master à Sorbonne. Profil technique associant développement d’applications web, conception d’API REST et infrastructures réseau. Intérêt pour le génie logiciel, l’automatisation des déploiements et la qualité du code."
 skills=[
@@ -74,7 +74,7 @@ doc.build(story)
 
 # Semantic web CV plus full existing project directory.
 html=f'''<!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="CV de Lina Tireche, ingénieure réseaux, développement full-stack et DevOps."><meta name="theme-color" content="#d4ff3f"><title>CV - Lina Tireche</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.svg"></head>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="CV de Lina Tireche (Lina Techno), ingénieure réseaux, développement full-stack et DevOps."><meta name="theme-color" content="#d4ff3f"><title>CV - Lina Tireche (Lina Techno)</title><link rel="stylesheet" href="/style.css"><link rel="icon" href="/favicon.svg"></head>
 <body><a class="skip" href="#cv">Aller au CV</a><header class="nav"><a class="brand" href="https://lina-tireche.tech">LT<span>.</span></a><nav aria-label="Navigation"><a href="https://lina-tireche.tech">Portfolio</a><a class="button" href="/CV_Lina_Tireche.pdf" download>Télécharger le PDF ↓</a><button id="print-cv" class="button secondary" type="button">Imprimer</button></nav></header>
 <main id="cv" class="shell"><article class="resume"><header class="identity"><h1>{name}</h1><p class="role">{e(title)}</p><address>{' · '.join(anchor(a,b) for a,b in contacts)}</address></header>
 <section><h2>Profil professionnel</h2><p>{e(profile)}</p></section>
